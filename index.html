@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glam & Glow - Pochettes de Maquillage Premium</title>
+    <meta name="description" content="Découvrez notre collection de pochettes de maquillage et de soins Glam & Glow. Qualité premium, design élégant et teintes rosées.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="logo">Glam & Glow ✨</div>
+        <ul class="nav-links">
+            <li><a href="#hero">Accueil</a></li>
+            <li class="dropdown">
+                <a href="#products">Boutique</a>
+                <ul class="dropdown-content">
+                    <li><a href="#products" class="filter-btn" data-filter="all">Tous nos produits</a></li>
+                    <li><a href="#products" class="filter-btn" data-filter="perso">Trousses personnalisées</a></li>
+                    <li><a href="#products" class="filter-btn" data-filter="crochet">Trousses en crochets</a></li>
+                </ul>
+            </li>
+            <li><a href="#about">À Propos</a></li>
+        </ul>
+        <div class="cart-icon" id="cart-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="9" cy="21" r="1"></circle>
+                <circle cx="20" cy="21" r="1"></circle>
+                <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+            </svg>
+            <span class="cart-count" id="cart-count">0</span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">L'élégance à portée de main.</h1>
+            <p class="hero-subtitle">Emportez vos essentiels de beauté partout avec style. Découvrez notre nouvelle collection de pochettes premium.</p>
+            <a href="#products" class="btn btn-primary">Découvrir la collection</a>
+        </div>
+        <div class="hero-image-container" style="perspective:1000px;">
+            <!-- Vidéo 3D 360 (Si l'utilisateur ajoute un fichier mp4) -->
+            <video src="sophia-360.mp4" class="hero-video" autoplay loop muted playsinline poster="sophia.jpg" onerror="this.style.display='none'; document.getElementById('hero-img-fallback').style.display='block';"></video>
+            
+            <!-- Fallback Image (utilisée tant que le fichier mp4 3D n'est pas présent) -->
+            <img src="sophia.jpg" id="hero-img-fallback" alt="Pochette Sophia 3D" class="hero-image css-3d-anim" onerror="this.src='https://placehold.co/800x800/ffb6c1/ffffff?text=Sophia+3D'">
+            
+            <div class="glass-card decor-card-1">✨ Tendance 2026</div>
+            <div class="glass-card decor-card-2">💖 100% Vegan</div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="section-header">
+            <h2>Nos Pochettes Signatures</h2>
+            <p>Conçues pour protéger vos produits avec élégance.</p>
+        </div>
+        
+        <div class="products-grid">
+            <!-- Product 1 -->
+            <div class="product-card" data-category="perso" data-id="sophia">
+                <div class="product-image-wrapper">
+                    <img src="sophia.jpg" alt="Pochette côtelée rose SOPHIA" onerror="this.src='https://placehold.co/600x600/ffe4e1/ff69b4?text=Pochette+Sophia'">
+                    <span class="badge">Nouveau</span>
+                </div>
+                <div class="product-info">
+                    <h3>Pochette Côtelée Rose "SOPHIA"</h3>
+                    <p class="price">99,00 DH</p>
+                    <button class="btn btn-secondary view-product">Voir le produit</button>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card" data-category="other" data-id="bindi">
+                <div class="product-image-wrapper">
+                    <img src="bindi.jpg" alt="Trousse Matelassée Florale Bindi Atelier" onerror="this.src='https://placehold.co/600x600/ffc0cb/ffffff?text=Trousse+Bindi'">
+                </div>
+                <div class="product-info">
+                    <h3>Trousse Matelassée "Bindi Atelier"</h3>
+                    <p class="price">75,00 DH</p>
+                    <button class="btn btn-secondary view-product">Voir le produit</button>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card" data-category="perso" data-id="chouchou">
+                <div class="product-image-wrapper">
+                    <img src="chouchou.jpg" alt="Pochette Moumoute Rose Chouchou" onerror="this.src='https://placehold.co/600x600/ffb6c1/ffffff?text=Pochette+Chouchou'">
+                    <span class="badge bestseller">Best-Seller</span>
+                </div>
+                <div class="product-info">
+                    <h3>Pochette Moumoute "Chouchou"</h3>
+                    <p class="price">89,00 DH</p>
+                    <button class="btn btn-secondary view-product">Voir le produit</button>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card" data-category="other" data-id="wouf">
+                <div class="product-image-wrapper">
+                    <img src="wouf.jpg" alt="Trousse Léopard WOUF" onerror="this.src='https://placehold.co/600x600/ffe4e1/ff69b4?text=Trousse+WOUF'">
+                </div>
+                <div class="product-info">
+                    <h3>Trousse Léopard "WOUF"</h3>
+                    <p class="price">115,00 DH</p>
+                    <button class="btn btn-secondary view-product">Voir le produit</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="no-products-msg" style="display: none; text-align: center; width: 100%; color: var(--text-light); font-size: 1.2rem; padding: 3rem 0; font-weight: 500;">Aucun article pour le moment</div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-container glass-panel">
+            <div class="about-text">
+                <h2>L'univers Glam & Glow</h2>
+                <p>Nous croyons que vos produits de beauté méritent un écrin aussi somptueux qu'eux. Nos pochettes sont créées avec amour, en utilisant des matériaux de haute qualité, durables et élégants. Parce que chaque détail compte pour sublimer votre quotidien.</p>
+            </div>
+            <div class="features">
+                <div class="feature">
+                    <div class="feature-icon">🌿</div>
+                    <h4>Matériaux Haut de Gamme</h4>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">✈️</div>
+                    <h4>Parfait pour le voyage</h4>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">💧</div>
+                    <h4>Facile à nettoyer</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>Glam & Glow ✨</h3>
+                <p>Votre beauté, toujours avec vous.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Liens Utiles</h4>
+                <ul>
+                    <li><a href="#hero">Accueil</a></li>
+                    <li><a href="#products">Boutique</a></li>
+                    <li><a href="#about">Notre Histoire</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact" style="display:flex; flex-direction:column; gap:0.5rem;">
+                <h4 style="margin-bottom:1rem; color:var(--text-dark);">Contactez-nous</h4>
+                <p style="margin:0;">📞 +33 6 12 34 56 78</p>
+                <p style="margin:0;">📸 <a href="https://instagram.com/" target="_blank" style="text-decoration:none; color:var(--text-light); transition:0.3s;" onmouseover="this.style.color='#ff69b4'" onmouseout="this.style.color='var(--text-light)'">@glam_and_glow_officiel</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Glam & Glow. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <!-- Toast Notification (Hidden by default) -->
+    <div id="toast" class="toast">Produit ajouté au panier ! 🛍️</div>
+
+    <!-- Cart Overlay & Drawer -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h2>Votre Panier</h2>
+            <button class="close-cart" id="close-cart">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items will be dynamically injected here -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total :</span>
+                <span id="cart-total-price">0,00 DH</span>
+            </div>
+            <button class="btn btn-primary checkout-btn" id="checkout-btn">Commander</button>
+        </div>
+    </div>
+
+    <!-- Product Details Modal -->
+    <div class="product-modal-overlay" id="product-modal">
+        <div class="product-modal-content">
+            <button class="close-modal" id="close-product-modal">&times;</button>
+            <div class="product-modal-layout">
+                <div class="product-modal-image">
+                    <img src="" alt="Product" id="pm-image">
+                </div>
+                <div class="product-modal-info">
+                    <h2 id="pm-title">Titre du produit</h2>
+                    <p class="pm-price" id="pm-price">0,00 DH</p>
+                    <p class="pm-desc" id="pm-desc">Description longue du produit.</p>
+                    
+                    <div class="pm-options">
+                        <div class="pm-option-group">
+                            <h4>Couleur</h4>
+                            <div class="color-options" id="pm-colors">
+                                <button class="color-btn active" style="background-color: #ffb6c1;" data-color="Rose" title="Rose"></button>
+                                <button class="color-btn" style="background-color: #ffffff; border:1px solid #ddd;" data-color="Blanc" title="Blanc"></button>
+                                <button class="color-btn" style="background-color: #87ceeb;" data-color="Bleu" title="Bleu"></button>
+                                <button class="color-btn" style="background-color: #2d3436;" data-color="Noire" title="Noire"></button>
+                            </div>
+                        </div>
+                        
+                        <div class="pm-option-group">
+                            <h4>Taille</h4>
+                            <div class="size-options" id="pm-sizes">
+                                <button class="size-btn active" data-size="S">S</button>
+                                <button class="size-btn" data-size="M">M</button>
+                                <button class="size-btn" data-size="L">L</button>
+                            </div>
+                        </div>
+
+                        <div class="pm-option-group" id="pm-perso-group" style="display: none;">
+                            <h4>Personnalisation</h4>
+                            <input type="text" class="perso-input" id="pm-perso" placeholder="Prénom à broder (optionnel)">
+                        </div>
+                    </div>
+                    
+                    <button class="btn btn-primary" id="pm-add-to-cart" style="width: 100%; margin-top:1.5rem;">Ajouter au panier</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Payment Modal (2 Steps) -->
+    <div class="payment-modal-overlay" id="payment-modal">
+        <form id="payment-form" style="display: flex; justify-content: center; align-items: center; width: 100%; height: 100%;">
+            <!-- Etape 1 : Livraison -->
+            <div class="payment-modal-content" id="payment-step-1">
+                <button type="button" class="close-payment closing-btn">&times;</button>
+                <div class="step-indicator">Étape 1 sur 2 : Livraison</div>
+                <h2 style="font-size: 1.8rem; margin-bottom: 0.5rem;">Informations de Livraison</h2>
+                <p style="margin-bottom: 1.5rem; font-size: 0.9rem; color: var(--text-light);">Veuillez saisir vos coordonnées pour la livraison.</p>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Nom</label>
+                        <input type="text" placeholder="Ex: Martin" required id="form-nom">
+                    </div>
+                    <div class="form-group">
+                        <label>Prénom</label>
+                        <input type="text" placeholder="Ex: Sophie" required id="form-prenom">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" placeholder="sophie@exemple.com" required id="form-email">
+                </div>
+                <div class="form-group">
+                    <label>Numéro de téléphone</label>
+                    <input type="tel" placeholder="+212 6..." required id="form-tel">
+                </div>
+                <div class="form-group">
+                    <label>Ville de Livraison</label>
+                    <select id="checkout-city" required class="form-select">
+                        <option value="">Sélectionnez votre ville...</option>
+                        <option value="Agadir">Agadir (Livraison Gratuite)</option>
+                        <option value="Casablanca">Casablanca (+35 DH)</option>
+                        <option value="Rabat">Rabat (+35 DH)</option>
+                        <option value="Marrakech">Marrakech (+35 DH)</option>
+                        <option value="Tanger">Tanger (+35 DH)</option>
+                        <option value="Autre">Autre Ville (+35 DH)</option>
+                    </select>
+                </div>
+                <div class="checkout-summary">
+                    <div class="summary-line">
+                        <span>Sous-total articles:</span>
+                        <span id="summary-subtotal">0,00 DH</span>
+                    </div>
+                    <div class="summary-line">
+                        <span>Frais de livraison:</span>
+                        <span id="summary-shipping">--</span>
+                    </div>
+                    <div class="summary-line total-line">
+                        <span>Total (Étape 1):</span>
+                        <span id="step1-total">0,00 DH</span>
+                    </div>
+                </div>
+                <button type="button" class="btn btn-primary" id="btn-next-step" style="width: 100%; margin-top: 1rem;">
+                    Continuer vers le paiement
+                </button>
+            </div>
+
+            <!-- Etape 2 : Paiement -->
+            <div class="payment-modal-content" id="payment-step-2" style="display: none;">
+                <button type="button" class="close-payment closing-btn">&times;</button>
+                <button type="button" class="back-btn" id="btn-prev-step">← Retour</button>
+                <div class="step-indicator">Étape 2 sur 2 : Paiement</div>
+                <h2 style="font-size: 1.8rem; margin-bottom: 0.5rem;">Moyen de paiement</h2>
+                
+                <div class="payment-methods" style="margin-top: 1.5rem; margin-bottom: 1.5rem;">
+                    <button type="button" class="payment-method-btn active" data-method="livraison">Paiement à la livraison</button>
+                    <button type="button" class="payment-method-btn" data-method="carte">Carte Bancaire</button>
+                    <button type="button" class="payment-method-btn" data-method="paypal">PayPal</button>
+                </div>
+                
+                <div id="cc-form-container" style="display: none;">
+                    <div class="form-group">
+                        <label>Nom sur la carte</label>
+                        <input type="text" placeholder="Sophie Martin" id="cc-name">
+                    </div>
+                    <div class="form-group">
+                        <label>Numéro de carte</label>
+                        <input type="text" placeholder="0000 0000 0000 0000" maxlength="19" id="cc-number">
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Date (MM/AA)</label>
+                            <input type="text" placeholder="12/26" maxlength="5" id="cc-exp">
+                        </div>
+                        <div class="form-group">
+                            <label>CVC</label>
+                            <input type="text" placeholder="123" maxlength="3" id="cc-cvc">
+                        </div>
+                    </div>
+                </div>
+
+                <div id="paypal-container" style="display: none; text-align: center; padding: 2rem 0;">
+                    <p style="color: var(--text-light); margin-bottom: 1rem;">Vous serez redirigé vers PayPal pour finaliser votre achat de façon sécurisée.</p>
+                </div>
+
+                <div id="livraison-container" style="text-align: center; padding: 1rem 0;">
+                    <p style="color: var(--text-light);">Vous paierez en espèces lors de la réception du colis.</p>
+                </div>
+                
+                <div class="checkout-summary" style="margin-top: 1rem;">
+                    <div class="summary-line total-line">
+                        <span>Total à Payer:</span>
+                        <span id="payment-amount">0,00 DH</span>
+                    </div>
+                </div>
+                
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;" id="final-submit-btn">
+                    Confirmer la commande
+                </button>
+            </div>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
